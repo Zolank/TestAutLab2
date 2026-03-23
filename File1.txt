@@ -1,8 +1,6 @@
-<<<<<<< HEAD
-=======
+
 STEP 2.2 DEVB  - EDIT FILE1 
 
->>>>>>> c8de2f7 (DevB edited File1)
 Edited line 1
 Edited line 2 
 
